@@ -4,3 +4,4 @@
 - **Carry my Luggage** (for next year): Imo the choosing between two bags is kinda awkward and unnatural with the pointing. Maybe just have one bag near the operator and have the robot find it and pick it up (with pointing becoming a DEM assistance). Also maybe change the scenario so the bag needs to be picked up at the car and brought back inside the arena. That way the tests goes right into the meat of the test which imo is the following.
 - **Storing Groceries**: Bonus Points for placing tiny/heavy only when picked up
 - **Storing Groceries**: Storing an object without categorizing it correctly should be -50. Nvm that penalty just needs to be removed.
+- **Storing Groceries**: and and typo
