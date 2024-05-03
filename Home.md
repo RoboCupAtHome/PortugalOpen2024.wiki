@@ -1,1 +1,4 @@
 ### Rulebook/Scoring Issues:
+
+Receptionist (for next year): Teams seem to be scoring very well. Maybe add more people to make recognition and finding a free seat more difficult. Could be just more people from the start and we remove the host role. Or maybe add more people between the two guests arriving.
+Carry my Luggage (for next year): Imo the choosing between two bags is kinda awkward and unnatural with the pointing. Maybe just have one bag near the operator and have the robot find it and pick it up (with pointing becoming a DEM assistance). Also maybe change the scenario so the bag needs to be picked up at the car and brought back inside the arena. That way the tests goes right into the meat of the test which imo is the following.
