@@ -5,4 +5,5 @@
 - **Storing Groceries**: Bonus Points for placing tiny/heavy only when picked up (I guess this is already in the rules in the DEM section)
 - **Storing Groceries**: Storing an object without categorizing it correctly should be -50. Nvm that penalty just needs to be removed.
 - **Storing Groceries**: and and typo
+- **Storing Groceries**: Clarify that the visualization must show enough of the surrounding scene
 - **Clean the Table**: DEM penalties are wack
