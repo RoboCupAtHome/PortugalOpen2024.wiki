@@ -9,3 +9,4 @@
 - **Clean the Table**: DEM penalties are wack
 - **Restaurant**: I see no need why only the team leader can stay with the robot. Let's maybe just limit it to 2 person per team.
 - **Restaurant**: Add something about the robot needing to get back to the bar. Maybe add a penalty for not getting close to the bar
+- **Restaurant**: Custom Operator just giving 10% penalty is too low imo
